@@ -1,0 +1,10 @@
+[
+ {"code":"000834","directLimit":50,"agencyLimitAtVerify":5,"announcementDate":"2026-11-27","announcementUrl":"https://www.dcfund.com.cn/plat_files/upload/ann_upload/20261126/202611261795698779141.pdf","verifiedAt":"2026-12-23","note":"大成直销（APP/官网/微信）50元，代销5元"},
+ {"code":"008971","directLimit":50,"agencyLimitAtVerify":5,"announcementDate":"2026-11-27","announcementUrl":"https://www.dcfund.com.cn/plat_files/upload/ann_upload/20261126/202611261795698779141.pdf","verifiedAt":"2026-12-23","note":"大成直销（APP/官网/微信）50元，代销5元"},
+ {"code":"539001","directLimit":50,"agencyLimitAtVerify":10,"announcementDate":"2026-08-19","announcementUrl":"https://fund.eastmoney.com/gonggao/539001,AN202608191828132673.html","verifiedAt":"2026-12-23","note":"建信直销（官网/APP）50元，代销10元"},
+ {"code":"012752","directLimit":50,"agencyLimitAtVerify":10,"announcementDate":"2026-08-19","announcementUrl":"https://fund.eastmoney.com/gonggao/539001,AN202608191828132673.html","verifiedAt":"2026-12-23","note":"建信直销（官网/APP）50元，代销10元"},
+ {"code":"021000","directLimit":200,"agencyLimitAtVerify":null,"announcementDate":"2026-07-20","announcementUrl":"http://notice.10jqka.com.cn/api/pdf/aa26f0b2a01187ee.pdf","verifiedAt":"2026-12-23","note":"I类直销专属份额，代销不可售；仅南方基金APP/官网"},
+ {"code":"021778","directLimit":200,"agencyLimitAtVerify":null,"announcementDate":"2026-12-04","announcementUrl":"https://fund.eastmoney.com/gonggao/021778,AN202612041832362004.html","verifiedAt":"2026-12-23","note":"F类直销专属份额，代销不可售；仅广发基金直销渠道"},
+ {"code":"096001","directLimit":500,"agencyLimitAtVerify":50,"announcementDate":"2026-10-15","announcementUrl":"https://fund.eastmoney.com/gonggao/096001,AN202610151830479604.html","verifiedAt":"2026-12-23","note":"标普500等权重（非市值加权标普500）；大成直销500元，代销50元"},
+ {"code":"008401","directLimit":500,"agencyLimitAtVerify":50,"announcementDate":"2026-10-15","announcementUrl":"https://fund.eastmoney.com/gonggao/096001,AN202610151830479604.html","verifiedAt":"2026-12-23","note":"标普500等权重（非市值加权标普500）；大成直销500元，代销50元"}
+]
