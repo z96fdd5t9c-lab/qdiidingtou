@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-23T23:34:43.860378+00:00",
+ "fetchedAt": "2026-12-24T06:14:11.517553+00:00",
  "source": "天天基金/东方财富（代销口径）+ 蚂蚁基金在售标记 + 腾讯行情ETF溢价；直销限额为基金公司公告人工核验",
  "funds": [
   {
@@ -958,145 +958,145 @@
    "code": "513100",
    "index": "nasdaq",
    "name": "纳指ETF国泰",
-   "price": 2.21,
-   "iopv": 1.838,
-   "premiumPct": 20.24,
-   "quoteTime": "20261223161450"
+   "price": 2.239,
+   "iopv": 1.8612,
+   "premiumPct": 20.3,
+   "quoteTime": "20261224141410"
   },
   {
    "code": "159941",
    "index": "nasdaq",
    "name": "纳指ETF广发",
-   "price": 1.626,
-   "iopv": 1.3734,
-   "premiumPct": 18.39,
-   "quoteTime": "20261223161418"
+   "price": 1.659,
+   "iopv": 1.3905,
+   "premiumPct": 19.31,
+   "quoteTime": "20261224141409"
   },
   {
    "code": "513300",
    "index": "nasdaq",
    "name": "纳斯达克ETF华夏",
-   "price": 2.716,
-   "iopv": 2.2967,
-   "premiumPct": 18.26,
-   "quoteTime": "20261223161445"
+   "price": 2.768,
+   "iopv": 2.3233,
+   "premiumPct": 19.14,
+   "quoteTime": "20261224141409"
   },
   {
    "code": "159696",
    "index": "nasdaq",
    "name": "纳指ETF易方达",
-   "price": 2.028,
-   "iopv": 1.7126,
-   "premiumPct": 18.42,
-   "quoteTime": "20261223161430"
+   "price": 2.064,
+   "iopv": 1.734,
+   "premiumPct": 19.03,
+   "quoteTime": "20261224141406"
   },
   {
    "code": "513110",
    "index": "nasdaq",
    "name": "纳指ETF华泰柏瑞",
-   "price": 2.421,
-   "iopv": 2.1127,
-   "premiumPct": 14.59,
-   "quoteTime": "20261223161453"
+   "price": 2.476,
+   "iopv": 2.1394,
+   "premiumPct": 15.73,
+   "quoteTime": "20261224141410"
   },
   {
    "code": "159659",
    "index": "nasdaq",
    "name": "纳斯达克100ETF招商",
-   "price": 2.332,
-   "iopv": 1.9903,
-   "premiumPct": 17.17,
-   "quoteTime": "20261223161403"
+   "price": 2.383,
+   "iopv": 2.0188,
+   "premiumPct": 18.04,
+   "quoteTime": "20261224141409"
   },
   {
    "code": "159513",
    "index": "nasdaq",
    "name": "纳斯达克100ETF大成",
-   "price": 1.756,
-   "iopv": 1.5311,
-   "premiumPct": 14.69,
-   "quoteTime": "20261223161500"
+   "price": 1.796,
+   "iopv": 1.5497,
+   "premiumPct": 15.89,
+   "quoteTime": "20261224141409"
   },
   {
    "code": "159501",
    "index": "nasdaq",
    "name": "纳指ETF嘉实",
-   "price": 2.045,
-   "iopv": 1.7269,
-   "premiumPct": 18.42,
-   "quoteTime": "20261223161500"
+   "price": 2.082,
+   "iopv": 1.7487,
+   "premiumPct": 19.06,
+   "quoteTime": "20261224141406"
   },
   {
    "code": "159660",
    "index": "nasdaq",
    "name": "纳指ETF汇添富",
-   "price": 2.337,
-   "iopv": 2.0103,
-   "premiumPct": 16.25,
-   "quoteTime": "20261223161418"
+   "price": 2.382,
+   "iopv": 2.0356,
+   "premiumPct": 17.02,
+   "quoteTime": "20261224141409"
   },
   {
    "code": "513870",
    "index": "nasdaq",
    "name": "纳指ETF富国",
-   "price": 2.044,
-   "iopv": 1.7511,
-   "premiumPct": 16.73,
-   "quoteTime": "20261223161455"
+   "price": 2.083,
+   "iopv": 1.7732,
+   "premiumPct": 17.47,
+   "quoteTime": "20261224141409"
   },
   {
    "code": "513390",
    "index": "nasdaq",
    "name": "纳指100ETF博时",
-   "price": 2.4,
-   "iopv": 2.0636,
-   "premiumPct": 16.3,
-   "quoteTime": "20261223161448"
+   "price": 2.446,
+   "iopv": 2.0893,
+   "premiumPct": 17.07,
+   "quoteTime": "20261224141408"
   },
   {
    "code": "159632",
    "index": "nasdaq",
    "name": "纳斯达克ETF华安",
-   "price": 2.429,
-   "iopv": 2.0904,
-   "premiumPct": 16.2,
-   "quoteTime": "20261223161500"
+   "price": 2.477,
+   "iopv": 2.1166,
+   "premiumPct": 17.03,
+   "quoteTime": "20261224141409"
   },
   {
    "code": "513500",
    "index": "sp500",
    "name": "标普500ETF博时",
-   "price": 2.566,
-   "iopv": 2.321,
-   "premiumPct": 10.56,
-   "quoteTime": "20261223161444"
+   "price": 2.593,
+   "iopv": 2.3402,
+   "premiumPct": 10.8,
+   "quoteTime": "20261224141409"
   },
   {
    "code": "159612",
    "index": "sp500",
    "name": "标普500ETF国泰",
-   "price": 1.998,
-   "iopv": 1.8206,
-   "premiumPct": 9.74,
-   "quoteTime": "20261223161430"
+   "price": 2.026,
+   "iopv": 1.8354,
+   "premiumPct": 10.38,
+   "quoteTime": "20261224141409"
   },
   {
    "code": "513650",
    "index": "sp500",
    "name": "标普500ETF南方",
-   "price": 1.922,
-   "iopv": 1.7689,
-   "premiumPct": 8.66,
-   "quoteTime": "20261223161445"
+   "price": 1.949,
+   "iopv": 1.784,
+   "premiumPct": 9.25,
+   "quoteTime": "20261224141409"
   },
   {
    "code": "159655",
    "index": "sp500",
    "name": "标普500ETF华夏",
-   "price": 1.954,
-   "iopv": 1.7884,
-   "premiumPct": 9.26,
-   "quoteTime": "20261223161421"
+   "price": 1.983,
+   "iopv": 1.8019,
+   "premiumPct": 10.05,
+   "quoteTime": "20261224141409"
   }
  ],
  "directLimits": [
