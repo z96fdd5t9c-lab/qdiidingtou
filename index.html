@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QDII定投规划计算器 - 纳指100/标普500限购额度分配与A/C类费用计算</title>
+<meta name="description" content="输入每月定投金额，按QDII基金当日限购额度自动拼凑纳斯达克100、标普500场外基金分配方案，计算A类C类费用、直销额度差异与场内ETF溢价成本。数据每日更新，仅供计算参考。">
+<link rel="canonical" href="https://qdiidingtou.com/">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:#f6f7f9;color:#1a1a2e;line-height:1.55}
+.wrap{max-width:860px;margin:0 auto;padding:16px}
+header h1{font-size:24px;margin:12px 0 4px}.sub{color:#666;font-size:14px}
+.card{background:#fff;border-radius:12px;padding:16px;margin:14px 0;box-shadow:0 1px 4px rgba(0,0,0,.06)}
+.tabs{display:flex;gap:8px}.tabs button{flex:1;padding:12px;border:1px solid #ddd;background:#fff;border-radius:10px;font-size:16px;cursor:pointer}
+.tabs button.on{background:#155eef;color:#fff;border-color:#155eef}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:14px}
+label{font-size:13px;color:#555;display:block}input{width:100%;padding:10px;font-size:17px;border:1px solid #ccc;border-radius:8px;margin-top:4px}
+.big{font-size:20px;font-weight:700}.ok{color:#0a7d42}.warn{color:#c0392b}
+table{width:100%;border-collapse:collapse;font-size:14px}th,td{padding:7px 6px;border-bottom:1px solid #eee;text-align:left}
+.badge{display:inline-block;padding:1px 7px;border-radius:9px;font-size:12px;background:#e8f5ee;color:#0a7d42}
+.badge.no{background:#f3f3f3;color:#888}.badge.review{background:#fff3cd;color:#8a6d00}
+.small{font-size:13px;color:#666}.scroll{overflow-x:auto}
+footer{font-size:12px;color:#888;padding:20px 0 40px}
+a{color:#155eef}
+</style>
+</head>
+<body><div class="wrap">
+<header>
+<h1>QDII定投规划计算器</h1>
+<p class="sub">纳指100 / 标普500 场外基金限购额度拼凑 · A/C类费用 · 直销额度 · 场内溢价对照</p>
+<p class="small" id="meta">数据加载中…</p>
+</header>
+
+<div class="card"><h3>这个工具解决什么问题？</h3>
+<p>想定投纳斯达克100或标普500，却发现每只QDII基金每天只让买几元到几十元？这是因为基金公司外汇额度紧张，普遍限购。本工具每日汇总各基金的限购额度与费率，帮你算清三件事：</p>
+<ul>
+<li><b>每月到底能投进去多少</b>：按年费从低到高拼凑多只基金，算出代销平台与基金公司直销App两种渠道的可投上限与差额；</li>
+<li><b>A类还是C类更划算</b>：按2026年新规（销售服务费持有满1年停收）计算持有期总费用与临界年限；</li>
+<li><b>场内ETF溢价有多贵</b>：对照场内ETF溢价率，算清一次买满要多付多少溢价。</li>
+</ul>
+<p class="small">使用方法：选择指数，输入每月想投金额、计划持有年限与每月申购天数，结果自动更新。本工具仅做数据整理与费用计算，不推荐任何基金，不构成投资建议。</p></div>
+
+
+<div class="card">
+<div class="tabs">
+<button id="tab-nasdaq" class="on" onclick="setIndex('nasdaq')">纳斯达克100</button>
+<button id="tab-sp500" onclick="setIndex('sp500')">标普500</button>
+</div>
+<div class="grid">
+<div><label>每月想投（元）</label><input id="amount" type="number" value="3000" min="10" step="100" oninput="calc()"></div>
+<div><label>计划持有（年）</label><input id="years" type="number" value="5" min="0.5" max="30" step="0.5" oninput="calc()"></div>
+<div><label>每月申购天数</label><input id="days" type="number" value="22" min="1" max="31" oninput="calc()"></div>
+</div>
+<div id="alt-toggle" style="display:none;margin-top:10px"><label style="display:flex;align-items:center;gap:8px;cursor:pointer"><input type="checkbox" id="include-alt" checked onchange="calc()" style="width:auto"> 包含等权重替代基金（标普500等权重 / 标普100等权重，指数与市值加权不同）</label></div>
+</div>
+
+<div class="card" id="summary"></div>
+<div class="card"><h3>每日拼凑清单（代销口径）</h3>
+<p class="small">代销限额在支付宝 / 微信 / 天天基金等代销渠道合并计算。按年费从低到高拼凑，仅为计算结果，非推荐。</p>
+<div class="scroll"><table id="plan"></table></div></div>
+<div class="card"><h3>每日拼凑清单（加上基金公司直销App）</h3>
+<p class="small">直销限额与代销独立计算，渠道列标“直销”的需在基金公司自家App下单。按年费从低到高拼凑，仅为计算结果，非推荐。</p>
+<div class="scroll"><table id="plan-direct"></table></div></div>
+
+<div class="card" id="direct"></div>
+<div class="card" id="alt"></div>
+<div class="card" id="ac"></div>
+<div class="card" id="etf"></div>
+
+<div class="card"><h3>常见问题</h3>
+<p><b>为什么每只基金限额这么低？</b><br>QDII基金需要外汇额度投资海外市场，额度紧张时基金公司会限制每日申购金额，部分基金甚至暂停申购，限额会随额度情况调整。</p>
+<p><b>代销和直销限额为什么不同？</b><br>代销渠道（支付宝、微信、天天基金等）合并计算限额；基金公司自家App的直销限额独立计算，部分基金直销额度明显更高，本工具直销数据均来自基金公司公告核验。</p>
+<p><b>等权重替代基金是什么？</b><br>标普500等权重、标普100等权重与市值加权指数成分权重不同，走势与回撤有差异。在市值加权基金暂停申购时，它们可能仍有额度，本工具单列标注，由你决定是否包含。</p>
+<p><b>数据多久更新？</b><br>限额与状态每个交易日上午更新，费率定期复核。下单前请以基金公司最新公告及所用平台下单页为准。</p></div>
+
+<footer>
+<p>数据来源：天天基金/东方财富公开数据（代销口径）、蚂蚁基金在售标记、腾讯行情ETF溢价；直销限额为基金公司公告人工核验，附公告链接。下单前请以基金公司最新公告及所用平台下单页为准。</p>
+<p>风险提示：本工具仅做数据整理与费用计算，不构成投资建议，不推荐任何基金，不承诺收益。QDII基金投资于海外市场，面临市场波动、汇率、额度限制等风险，基金过往业绩不预示未来表现。投资有风险，决策需谨慎。</p>
+</footer>
+</div>
+<script>
+let D=null, IDX='nasdaq';
+const $=id=>document.getElementById(id);
+const fmt=n=>'¥'+Math.round(n).toLocaleString('zh-CN');
+function setIndex(i){IDX=i;document.getElementById('alt-toggle').style.display=i==='sp500'?'':'none';$('tab-nasdaq').classList.toggle('on',i==='nasdaq');$('tab-sp500').classList.toggle('on',i==='sp500');calc();}
+function annual(f){return (f.mgmtFee||0)+(f.custodyFee||0)+(f.salesFee||0);}
+function effCost(f,years){ // % of principal over holding period, 2026 rule: sales fee stops after 1y
+  const base=((f.mgmtFee||0)+(f.custodyFee||0))*years;
+  const sales=(f.salesFee||0)*Math.min(years,1);
+  return (f.subscriptionFee||0)+base+sales;
+}
+function pool(withDirect){
+  const direct={}; (D.directLimits||[]).forEach(d=>direct[d.code]=d);
+  const incAlt=IDX==='sp500'&&document.getElementById('include-alt')&&document.getElementById('include-alt').checked;
+  return D.funds.filter(f=>(f.index===IDX||(incAlt&&['sp500ew','sp100ew'].includes(f.index))) && (f.available||(withDirect&&direct[f.code])))
+    .map(f=>{
+      let limit=f.available?(f.dailyLimit||0):0, via='代销';
+      if(withDirect&&direct[f.code]&&direct[f.code].directLimit>limit){limit=direct[f.code].directLimit;via='直销';}
+      return {...f,limit,via};
+    }).filter(f=>f.limit>0);
+}
+function allocate(withDirect,amount,days,years){
+  const list=pool(withDirect).sort((a,b)=>effCost(a,years)-effCost(b,years));
+  const dailyNeed=amount/days; let remain=dailyNeed; const rows=[];
+  for(const f of list){ if(remain<=0)break; const take=Math.min(f.limit,remain);
+    if(take>=1){rows.push({...f,take});remain-=take;} }
+  const daily=rows.reduce((s,r)=>s+r.take,0);
+  return {rows,daily,monthly:daily*days,maxDaily:list.reduce((s,f)=>s+f.limit,0)};
+}
+function badge(f){
+  if(f.alipayStatus==='on_sale')return '<span class="badge">支付宝可买</span>';
+  if(f.alipayStatus==='paused')return '<span class="badge no">支付宝暂停</span>';
+  if(f.alipayStatus==='not_sold')return '<span class="badge no">支付宝不代销</span>';
+  return '';
+}
+function calc(){
+  if(!D)return;
+  const amount=+$('amount').value||0, years=+$('years').value||1, days=+$('days').value||22;
+  const a=allocate(false,amount,days,years), b=allocate(true,amount,days,years);
+  const gap=Math.max(0,amount-a.monthly);
+  $('summary').innerHTML=`<div class="big">只用代销平台：每月可投 <span class="${gap?'warn':'ok'}">${fmt(Math.min(a.monthly,amount))}</span>${gap?`，差额 ${fmt(gap)}`:''}</div>
+  <p class="small">代销日限额合计 ${fmt(a.maxDaily)}/日 × ${days} 天 = 每月上限 ${fmt(a.maxDaily*days)}。
+</p><div class="big">加上基金公司直销App：每月可投 <span class="${b.monthly>=amount?'ok':'warn'}">${fmt(Math.min(b.monthly,amount))}</span>${b.monthly<amount?`，差额 ${fmt(amount-b.monthly)}`:''}</div>
+  <p class="small">直销日限额合计 ${fmt(b.maxDaily)}/日 × ${days} 天 = 每月上限 ${fmt(b.maxDaily*days)}；比只用代销每月多投 ${fmt(Math.max(0,Math.min(b.monthly,amount)-Math.min(a.monthly,amount)))}。</p>`;
+  $('plan').innerHTML='<tr><th>基金</th><th>代码</th><th>每日投</th><th>日限额</th><th>年费合计</th><th>渠道</th><th></th></tr>'+
+    (a.rows.length?a.rows.map(f=>`<tr><td>${f.name}${['sp500ew','sp100ew'].includes(f.index)?' <span class="badge review">等权重替代</span>':''}</td><td>${f.code}</td><td>${fmt(f.take)}</td><td>${fmt(f.limit)}</td><td>${annual(f).toFixed(2)}%</td><td>${f.via}</td><td>${badge(f)}</td></tr>`).join('')
+    :'<tr><td colspan="7">当前该指数场外基金全部暂停申购，可投 ¥0。见下方额度替代参考。</td></tr>');
+  $('plan-direct').innerHTML='<tr><th>基金</th><th>代码</th><th>每日投</th><th>日限额</th><th>年费合计</th><th>渠道</th><th></th></tr>'+
+    (b.rows.length?b.rows.map(f=>`<tr><td>${f.name}${['sp500ew','sp100ew'].includes(f.index)?' <span class="badge review">等权重替代</span>':''}</td><td>${f.code}</td><td>${fmt(f.take)}</td><td>${fmt(f.limit)}</td><td>${annual(f).toFixed(2)}%</td><td>${f.via}</td><td>${badge(f)}</td></tr>`).join('')
+    :'<tr><td colspan="7">当前该指数场外基金全部暂停申购（含直销），可投 ¥0。见下方额度替代参考。</td></tr>');
+  // direct list
+  const byCode={}; D.funds.forEach(f=>byCode[f.code]=f);
+  $('direct').innerHTML='<h3>直销≠代销差异清单（公告核验）</h3><div class="scroll"><table><tr><th>基金</th><th>代销限额</th><th>直销限额</th><th>公告</th><th>核验</th></tr>'+
+    (D.directLimits||[]).filter(d=>byCode[d.code]&&byCode[d.code].index===IDX).map(d=>{const f=byCode[d.code]||{};
+      return `<tr><td>${f.name||d.code} ${d.code}${d.needsReview?' <span class="badge review">待复核</span>':''}<br><span class="small">${d.note||''}</span></td><td>${d.agencyLimitAtVerify==null?'不可售':fmt(d.agencyLimitAtVerify)}</td><td><b>${fmt(d.directLimit)}</b></td><td><a href="${d.announcementUrl}" target="_blank" rel="noopener">${d.announcementDate}</a></td><td>${d.verifiedAt}</td></tr>`}).join('')+
+    '</table></div>'+(((D.directLimits||[]).filter(d=>byCode[d.code]&&byCode[d.code].index===IDX).length)?'':'<p class="small">当前该指数暂无直销≠代销的公告核验差异。</p>')+'<p class="small">直销限额以基金公司最新公告及下单页为准。</p>';
+  // alternatives
+  const alts=IDX==='sp500'?D.funds.filter(f=>['sp100ew','sp500ew'].includes(f.index)&&f.available):[];
+  $('alt').style.display=alts.length?'':'none';
+  const direct={}; (D.directLimits||[]).forEach(d=>direct[d.code]=d);
+  $('alt').innerHTML='<h3>额度替代参考（指数不同，仅数据参考）</h3>'+
+    '<p class="small">标普100等权重/标普500等权重与市值加权指数走势、回撤不同，不混入上方拼凑，非推荐。</p><div class="scroll"><table><tr><th>基金</th><th>日限额</th><th>每月最多</th><th>可补差额</th><th></th></tr>'+
+    alts.map(f=>{const dl=direct[f.code]?Math.max(f.dailyLimit||0,direct[f.code].directLimit):(f.dailyLimit||0);
+      const monthly=dl*days; const cover=gap?Math.min(100,monthly/gap*100):100;
+      return `<tr><td>${f.name} ${f.code}</td><td>${fmt(f.dailyLimit||0)}${direct[f.code]?'（直销'+fmt(direct[f.code].directLimit)+'）':''}</td><td>${fmt(monthly)}</td><td>${gap?cover.toFixed(0)+'%':'—'}</td><td>${badge(f)}</td></tr>`}).join('')+
+    '</table></div>';
+  // A/C
+  const pairs={};
+  D.funds.filter(f=>f.index===IDX).forEach(f=>{const k=f.company;pairs[k]=pairs[k]||{};pairs[k][f.shareClass]=f;});
+  const rows=Object.values(pairs).filter(p=>p.A&&p.C).map(p=>{
+    const aCost=effCost(p.A,years), cCost=effCost(p.C,years);
+    const diff=(p.C.salesFee||0)-(p.A.salesFee||0);
+    const cross=diff>0?((p.A.subscriptionFee||0)/diff):null;
+    return `<tr><td>${p.A.company}</td><td>${aCost.toFixed(2)}%</td><td>${cCost.toFixed(2)}%</td><td>${aCost<=cCost?'A类总费用较低':'C类总费用较低'}</td><td>${cross?cross.toFixed(2)+'年':'—'}</td></tr>`;
+  }).join('');
+  $('ac').innerHTML=`<h3>A类 / C类费用对比（持有${years}年，2026新规：销售服务费满1年停收）</h3><div class="scroll"><table><tr><th>基金公司</th><th>A类总费用</th><th>C类总费用</th><th>计算结论</th><th>临界年限</th></tr>${rows}</table></div><p class="small">总费用=申购费（折后）+（管理费+托管费）×年限+销售服务费×min（年限，1）。纯费用计算，未计赎回费。</p>`;
+  // ETF
+  const etfs=D.etfs.filter(e=>e.index===IDX).sort((x,y)=>x.premiumPct-y.premiumPct);
+  const minP=etfs.length?etfs[0].premiumPct:0;
+  $('etf').innerHTML='<h3>场内ETF溢价对照</h3>'+
+    (etfs.length?`<p class="small">场内一次买满 ${fmt(amount)}，按最低溢价 ${minP.toFixed(2)}% 计算约多付 <b>${fmt(amount*minP/100)}</b> 溢价；场外按净值慢慢投无溢价，但受限额约束。溢价会随市场变化，回归风险自担。</p>
+    <div class="scroll"><table><tr><th>ETF</th><th>代码</th><th>价格</th><th>IOPV</th><th>溢价率</th></tr>`+
+    etfs.map(e=>`<tr><td>${e.name}</td><td>${e.code}</td><td>${e.price}</td><td>${e.iopv}</td><td>${e.premiumPct.toFixed(2)}%</td></tr>`).join('')+'</table></div>'
+    :'<p class="small">暂无ETF溢价数据。</p>');
+}
+fetch('data.json').then(r=>r.json()).then(d=>{D=d;
+  $('meta').textContent='数据更新：'+new Date(d.fetchedAt).toLocaleString('zh-CN',{timeZone:'Asia/Shanghai'})+'（北京时间）· '+(d.source||'');
+  calc();
+}).catch(e=>{$('meta').textContent='数据加载失败，请稍后刷新。';});
+</script>
+</body></html>
