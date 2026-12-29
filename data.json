@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-29T08:46:38.662929+00:00",
+ "fetchedAt": "2026-12-29T09:55:47.011735+00:00",
  "source": "天天基金/东方财富（代销口径）+ 蚂蚁基金在售标记 + 腾讯行情ETF溢价；直销限额为基金公司公告人工核验",
  "funds": [
   {
@@ -632,7 +632,7 @@
   {
    "code": "050025",
    "name": "博时标普500ETF联接A",
-   "nav": 5.3746,
+   "nav": 5.3679,
    "statusText": "暂停申购",
    "available": false,
    "dailyLimit": 100.0,
@@ -651,7 +651,7 @@
   {
    "code": "006075",
    "name": "博时标普500ETF联接C",
-   "nav": 5.1981,
+   "nav": 5.1915,
    "statusText": "暂停申购",
    "available": false,
    "dailyLimit": 100.0,
@@ -670,7 +670,7 @@
   {
    "code": "161125",
    "name": "易方达标普500指数人民币A",
-   "nav": 3.0241,
+   "nav": 3.0199,
    "statusText": "暂停申购",
    "available": false,
    "dailyLimit": 10.0,
@@ -689,7 +689,7 @@
   {
    "code": "012860",
    "name": "易方达标普500指数人民币C",
-   "nav": 2.9682,
+   "nav": 2.9639,
    "statusText": "暂停申购",
    "available": false,
    "dailyLimit": 10.0,
