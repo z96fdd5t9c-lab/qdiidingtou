@@ -1,11 +1,11 @@
 {
- "fetchedAt": "2026-12-28T10:14:57.712421+00:00",
+ "fetchedAt": "2026-12-29T01:37:52.510138+00:00",
  "source": "天天基金/东方财富（代销口径）+ 蚂蚁基金在售标记 + 腾讯行情ETF溢价；直销限额为基金公司公告人工核验",
  "funds": [
   {
    "code": "270042",
    "name": "广发纳指100ETF联接人民币(QDII)A",
-   "nav": 7.635,
+   "nav": 7.6307,
    "statusText": "限大额",
    "available": true,
    "dailyLimit": 5.0,
@@ -24,7 +24,7 @@
   {
    "code": "006479",
    "name": "广发纳指100ETF联接人民币(QDII)C",
-   "nav": 7.4969,
+   "nav": 7.4926,
    "statusText": "限大额",
    "available": true,
    "dailyLimit": 5.0,
@@ -119,7 +119,7 @@
   {
    "code": "000834",
    "name": "大成纳斯达克100ETF联接(QDII)A",
-   "nav": 5.8438,
+   "nav": 5.8411,
    "statusText": "限大额",
    "available": true,
    "dailyLimit": 5.0,
@@ -138,7 +138,7 @@
   {
    "code": "008971",
    "name": "大成纳斯达克100ETF联接(QDII)C",
-   "nav": 5.784,
+   "nav": 5.7812,
    "statusText": "限大额",
    "available": true,
    "dailyLimit": 5.0,
@@ -157,7 +157,7 @@
   {
    "code": "016452",
    "name": "南方纳斯达克100指数发起(QDII)A",
-   "nav": 2.1559,
+   "nav": 2.1547,
    "statusText": "限大额",
    "available": true,
    "dailyLimit": 10.0,
@@ -176,7 +176,7 @@
   {
    "code": "016453",
    "name": "南方纳斯达克100指数发起(QDII)C",
-   "nav": 2.1456,
+   "nav": 2.1444,
    "statusText": "限大额",
    "available": true,
    "dailyLimit": 10.0,
@@ -195,7 +195,7 @@
   {
    "code": "018043",
    "name": "天弘纳斯达克100指数发起(QDII)A",
-   "nav": 1.9199,
+   "nav": 1.9189,
    "statusText": "暂停申购",
    "available": false,
    "dailyLimit": 100.0,
@@ -214,7 +214,7 @@
   {
    "code": "018044",
    "name": "天弘纳斯达克100指数发起(QDII)C",
-   "nav": 1.9025,
+   "nav": 1.9015,
    "statusText": "暂停申购",
    "available": false,
    "dailyLimit": 100.0,
@@ -271,7 +271,7 @@
   {
    "code": "019547",
    "name": "招商纳斯达克100ETF发起式联接(QDII)A",
-   "nav": 1.4932,
+   "nav": 1.4924,
    "statusText": "暂停申购",
    "available": false,
    "dailyLimit": 10.0,
@@ -290,7 +290,7 @@
   {
    "code": "019548",
    "name": "招商纳斯达克100ETF发起式联接(QDII)C",
-   "nav": 1.4752,
+   "nav": 1.4744,
    "statusText": "暂停申购",
    "available": false,
    "dailyLimit": 10.0,
@@ -347,7 +347,7 @@
   {
    "code": "018966",
    "name": "汇添富纳斯达克100ETF发起式联接(QDII)人民币A",
-   "nav": 1.5343,
+   "nav": 1.5347,
    "statusText": "暂停申购",
    "available": false,
    "dailyLimit": 10.0,
@@ -366,7 +366,7 @@
   {
    "code": "018967",
    "name": "汇添富纳斯达克100ETF发起式联接(QDII)人民币C",
-   "nav": 1.5139,
+   "nav": 1.5143,
    "statusText": "暂停申购",
    "available": false,
    "dailyLimit": 10.0,
@@ -423,7 +423,7 @@
   {
    "code": "019736",
    "name": "宝盈纳斯达克100指数发起(QDII)A人民币",
-   "nav": 1.4074,
+   "nav": 1.4067,
    "statusText": "限大额",
    "available": true,
    "dailyLimit": 10.0,
@@ -442,7 +442,7 @@
   {
    "code": "019737",
    "name": "宝盈纳斯达克100指数发起(QDII)C人民币",
-   "nav": 1.3965,
+   "nav": 1.3958,
    "statusText": "限大额",
    "available": true,
    "dailyLimit": 10.0,
@@ -461,7 +461,7 @@
   {
    "code": "019441",
    "name": "万家纳斯达克100指数发起式(QDII)A",
-   "nav": 1.593,
+   "nav": 1.5921,
    "statusText": "限大额",
    "available": true,
    "dailyLimit": 5.0,
@@ -480,7 +480,7 @@
   {
    "code": "019442",
    "name": "万家纳斯达克100指数发起式(QDII)C",
-   "nav": 1.5817,
+   "nav": 1.5808,
    "statusText": "限大额",
    "available": true,
    "dailyLimit": 5.0,
@@ -499,7 +499,7 @@
   {
    "code": "019524",
    "name": "华泰柏瑞纳斯达克100ETF发起式联接(QDII)A",
-   "nav": 1.5574,
+   "nav": 1.5566,
    "statusText": "限大额",
    "available": true,
    "dailyLimit": 5.0,
@@ -518,7 +518,7 @@
   {
    "code": "019525",
    "name": "华泰柏瑞纳斯达克100ETF发起式联接(QDII)C",
-   "nav": 1.5431,
+   "nav": 1.5423,
    "statusText": "限大额",
    "available": true,
    "dailyLimit": 5.0,
@@ -537,7 +537,7 @@
   {
    "code": "016055",
    "name": "博时纳斯达克100ETF发起式联接(QDII)A人民币",
-   "nav": 2.0031,
+   "nav": 2.002,
    "statusText": "暂停申购",
    "available": false,
    "dailyLimit": null,
@@ -556,7 +556,7 @@
   {
    "code": "016057",
    "name": "博时纳斯达克100ETF发起式联接(QDII)C人民币",
-   "nav": 1.9751,
+   "nav": 1.974,
    "statusText": "暂停申购",
    "available": false,
    "dailyLimit": null,
@@ -575,7 +575,7 @@
   {
    "code": "160213",
    "name": "国泰纳斯达克100指数",
-   "nav": 4.19,
+   "nav": 4.188,
    "statusText": "限大额",
    "available": true,
    "dailyLimit": 10.0,
@@ -594,7 +594,7 @@
   {
    "code": "019172",
    "name": "摩根纳斯达克100指数(QDII)人民币A",
-   "nav": 1.6507,
+   "nav": 1.6499,
    "statusText": "暂停申购",
    "available": false,
    "dailyLimit": 0.0,
@@ -613,7 +613,7 @@
   {
    "code": "019173",
    "name": "摩根纳斯达克100指数(QDII)人民币C",
-   "nav": 1.634,
+   "nav": 1.6332,
    "statusText": "暂停申购",
    "available": false,
    "dailyLimit": 10.0,
@@ -708,7 +708,7 @@
   {
    "code": "017641",
    "name": "摩根标普500指数(QDII)人民币A",
-   "nav": 1.638,
+   "nav": 1.6372,
    "statusText": "暂停申购",
    "available": false,
    "dailyLimit": 0.0,
@@ -727,7 +727,7 @@
   {
    "code": "019305",
    "name": "摩根标普500指数(QDII)人民币C",
-   "nav": 1.621,
+   "nav": 1.6202,
    "statusText": "暂停申购",
    "available": false,
    "dailyLimit": 10.0,
@@ -784,7 +784,7 @@
   {
    "code": "017028",
    "name": "国泰标普500ETF发起联接(QDII)A人民币",
-   "nav": 1.6613,
+   "nav": 1.6605,
    "statusText": "暂停申购",
    "available": false,
    "dailyLimit": null,
@@ -803,7 +803,7 @@
   {
    "code": "017030",
    "name": "国泰标普500ETF发起联接(QDII)C人民币",
-   "nav": 1.641,
+   "nav": 1.6402,
    "statusText": "暂停申购",
    "available": false,
    "dailyLimit": null,
@@ -822,7 +822,7 @@
   {
    "code": "007721",
    "name": "天弘标普500发起(QDII-FOF)A",
-   "nav": 2.1683,
+   "nav": 2.1672,
    "statusText": "暂停申购",
    "available": false,
    "dailyLimit": 100.0,
@@ -841,7 +841,7 @@
   {
    "code": "007722",
    "name": "天弘标普500发起(QDII-FOF)C",
-   "nav": 2.1265,
+   "nav": 2.1254,
    "statusText": "暂停申购",
    "available": false,
    "dailyLimit": 100.0,
@@ -860,7 +860,7 @@
   {
    "code": "021000",
    "name": "南方纳斯达克100指数发起(QDII)I",
-   "nav": 2.1558,
+   "nav": 2.1546,
    "statusText": "限大额",
    "available": true,
    "dailyLimit": null,
@@ -879,7 +879,7 @@
   {
    "code": "021778",
    "name": "广发纳指100ETF联接(QDII)人民币F",
-   "nav": 7.6035,
+   "nav": 7.5992,
    "statusText": "限大额",
    "available": true,
    "dailyLimit": null,
@@ -898,7 +898,7 @@
   {
    "code": "096001",
    "name": "大成标普500等权重指数(QDII)A人民币",
-   "nav": 2.8186,
+   "nav": 2.8171,
    "statusText": "限大额",
    "available": true,
    "dailyLimit": 50.0,
@@ -917,7 +917,7 @@
   {
    "code": "008401",
    "name": "大成标普500等权重指数(QDII)C人民币",
-   "nav": 2.7999,
+   "nav": 2.7984,
    "statusText": "限大额",
    "available": true,
    "dailyLimit": 50.0,
@@ -959,144 +959,144 @@
    "index": "nasdaq",
    "name": "纳指ETF国泰",
    "price": 2.208,
-   "iopv": 1.868,
-   "premiumPct": 18.2,
-   "quoteTime": "20261228161454"
+   "iopv": 1.8632,
+   "premiumPct": 18.51,
+   "quoteTime": "20261229093744"
   },
   {
    "code": "159941",
    "index": "nasdaq",
    "name": "纳指ETF广发",
    "price": 1.641,
-   "iopv": 1.3958,
-   "premiumPct": 17.57,
-   "quoteTime": "20261228161433"
+   "iopv": 1.3922,
+   "premiumPct": 17.87,
+   "quoteTime": "20261229093739"
   },
   {
    "code": "513300",
    "index": "nasdaq",
    "name": "纳斯达克ETF华夏",
    "price": 2.723,
-   "iopv": 2.3276,
-   "premiumPct": 16.99,
-   "quoteTime": "20261228161454"
+   "iopv": 2.321,
+   "premiumPct": 17.32,
+   "quoteTime": "20261229093750"
   },
   {
    "code": "159696",
    "index": "nasdaq",
    "name": "纳指ETF易方达",
    "price": 2.038,
-   "iopv": 1.7406,
-   "premiumPct": 17.09,
-   "quoteTime": "20261228161433"
+   "iopv": 1.736,
+   "premiumPct": 17.4,
+   "quoteTime": "20261229093712"
   },
   {
    "code": "513110",
    "index": "nasdaq",
    "name": "纳指ETF华泰柏瑞",
    "price": 2.447,
-   "iopv": 2.1471,
-   "premiumPct": 13.97,
-   "quoteTime": "20261228161454"
+   "iopv": 2.1414,
+   "premiumPct": 14.27,
+   "quoteTime": "20261229093751"
   },
   {
    "code": "159659",
    "index": "nasdaq",
    "name": "纳斯达克100ETF招商",
    "price": 2.358,
-   "iopv": 2.0215,
-   "premiumPct": 16.65,
-   "quoteTime": "20261228161418"
+   "iopv": 2.0162,
+   "premiumPct": 16.95,
+   "quoteTime": "20261229093703"
   },
   {
    "code": "159513",
    "index": "nasdaq",
    "name": "纳斯达克100ETF大成",
    "price": 1.775,
-   "iopv": 1.5566,
-   "premiumPct": 14.03,
-   "quoteTime": "20261228161445"
+   "iopv": 1.5514,
+   "premiumPct": 14.41,
+   "quoteTime": "20261229093748"
   },
   {
    "code": "159501",
    "index": "nasdaq",
    "name": "纳指ETF嘉实",
    "price": 2.047,
-   "iopv": 1.7552,
-   "premiumPct": 16.62,
-   "quoteTime": "20261228161415"
+   "iopv": 1.7506,
+   "premiumPct": 16.93,
+   "quoteTime": "20261229093724"
   },
   {
    "code": "159660",
    "index": "nasdaq",
    "name": "纳指ETF汇添富",
    "price": 2.356,
-   "iopv": 2.0432,
-   "premiumPct": 15.31,
-   "quoteTime": "20261228161418"
+   "iopv": 2.0378,
+   "premiumPct": 15.61,
+   "quoteTime": "20261229093651"
   },
   {
    "code": "513870",
    "index": "nasdaq",
    "name": "纳指ETF富国",
    "price": 2.061,
-   "iopv": 1.7798,
-   "premiumPct": 15.8,
-   "quoteTime": "20261228161447"
+   "iopv": 1.7752,
+   "premiumPct": 16.1,
+   "quoteTime": "20261229093751"
   },
   {
    "code": "513390",
    "index": "nasdaq",
    "name": "纳指100ETF博时",
    "price": 2.417,
-   "iopv": 2.0972,
-   "premiumPct": 15.25,
-   "quoteTime": "20261228161454"
+   "iopv": 2.0917,
+   "premiumPct": 15.55,
+   "quoteTime": "20261229093739"
   },
   {
    "code": "159632",
    "index": "nasdaq",
    "name": "纳斯达克ETF华安",
    "price": 2.444,
-   "iopv": 2.1245,
-   "premiumPct": 15.04,
-   "quoteTime": "20261228161457"
+   "iopv": 2.1189,
+   "premiumPct": 15.34,
+   "quoteTime": "20261229093709"
   },
   {
    "code": "513500",
    "index": "sp500",
    "name": "标普500ETF博时",
-   "price": 2.578,
-   "iopv": 2.3544,
-   "premiumPct": 9.5,
-   "quoteTime": "20261228161500"
+   "price": 2.594,
+   "iopv": 2.351,
+   "premiumPct": 10.34,
+   "quoteTime": "20261229093751"
   },
   {
    "code": "159612",
    "index": "sp500",
    "name": "标普500ETF国泰",
    "price": 2.034,
-   "iopv": 1.8467,
-   "premiumPct": 10.14,
-   "quoteTime": "20261228161457"
+   "iopv": 1.8442,
+   "premiumPct": 10.29,
+   "quoteTime": "20261229093718"
   },
   {
    "code": "513650",
    "index": "sp500",
    "name": "标普500ETF南方",
    "price": 1.943,
-   "iopv": 1.8075,
-   "premiumPct": 7.5,
-   "quoteTime": "20261228161437"
+   "iopv": 1.7922,
+   "premiumPct": 8.41,
+   "quoteTime": "20261229093751"
   },
   {
    "code": "159655",
    "index": "sp500",
    "name": "标普500ETF华夏",
-   "price": 1.968,
-   "iopv": 1.8093,
-   "premiumPct": 8.77,
-   "quoteTime": "20261228161436"
+   "price": 1.974,
+   "iopv": 1.8065,
+   "premiumPct": 9.27,
+   "quoteTime": "20261229093748"
   }
  ],
  "directLimits": [
