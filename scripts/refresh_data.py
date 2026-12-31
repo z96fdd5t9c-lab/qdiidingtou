@@ -145,7 +145,7 @@ def main():
         for f in ex.map(job, POOL):
             if f: funds.append(f)
             else: failed += 1
-    direct = old.get("directLimits") or json.loads((ROOT/"scripts"/"direct_limits.json").read_text())
+    direct = json.loads((ROOT/"scripts"/"direct_limits.json").read_text())
     by_code = {f["code"]: f for f in funds}
     for d in direct:
         cur = by_code.get(d["code"], {}).get("dailyLimit")
