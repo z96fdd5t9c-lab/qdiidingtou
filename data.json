@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-31T02:58:23.860436+00:00",
+ "fetchedAt": "2026-12-31T03:12:30.282594+00:00",
  "source": "天天基金/东方财富（代销口径）+ 蚂蚁基金在售标记 + 腾讯行情ETF溢价；直销限额为基金公司公告人工核验",
  "funds": [
   {
@@ -958,64 +958,64 @@
    "code": "513100",
    "index": "nasdaq",
    "name": "纳指ETF国泰",
-   "price": 2.189,
+   "price": 2.187,
    "iopv": 1.8379,
-   "premiumPct": 19.1,
-   "quoteTime": "20261231105822"
+   "premiumPct": 18.99,
+   "quoteTime": "20261231111228"
   },
   {
    "code": "159941",
    "index": "nasdaq",
    "name": "纳指ETF广发",
-   "price": 1.626,
+   "price": 1.624,
    "iopv": 1.3731,
-   "premiumPct": 18.42,
-   "quoteTime": "20261231105821"
+   "premiumPct": 18.27,
+   "quoteTime": "20261231111230"
   },
   {
    "code": "513300",
    "index": "nasdaq",
    "name": "纳斯达克ETF华夏",
-   "price": 2.687,
+   "price": 2.683,
    "iopv": 2.2833,
-   "premiumPct": 17.68,
-   "quoteTime": "20261231105821"
+   "premiumPct": 17.51,
+   "quoteTime": "20261231111227"
   },
   {
    "code": "159696",
    "index": "nasdaq",
    "name": "纳指ETF易方达",
-   "price": 2.023,
+   "price": 2.021,
    "iopv": 1.7125,
-   "premiumPct": 18.13,
-   "quoteTime": "20261231105821"
+   "premiumPct": 18.01,
+   "quoteTime": "20261231111230"
   },
   {
    "code": "513110",
    "index": "nasdaq",
    "name": "纳指ETF华泰柏瑞",
-   "price": 2.421,
+   "price": 2.418,
    "iopv": 2.1124,
-   "premiumPct": 14.61,
-   "quoteTime": "20261231105821"
+   "premiumPct": 14.47,
+   "quoteTime": "20261231111227"
   },
   {
    "code": "159659",
    "index": "nasdaq",
    "name": "纳斯达克100ETF招商",
-   "price": 2.331,
+   "price": 2.329,
    "iopv": 1.9895,
-   "premiumPct": 17.17,
-   "quoteTime": "20261231105821"
+   "premiumPct": 17.06,
+   "quoteTime": "20261231111230"
   },
   {
    "code": "159513",
    "index": "nasdaq",
    "name": "纳斯达克100ETF大成",
-   "price": 1.754,
+   "price": 1.753,
    "iopv": 1.5307,
-   "premiumPct": 14.59,
-   "quoteTime": "20261231105821"
+   "premiumPct": 14.52,
+   "quoteTime": "20261231111230"
   },
   {
    "code": "159501",
@@ -1024,61 +1024,61 @@
    "price": 2.031,
    "iopv": 1.7268,
    "premiumPct": 17.62,
-   "quoteTime": "20261231105821"
+   "quoteTime": "20261231111227"
   },
   {
    "code": "159660",
    "index": "nasdaq",
    "name": "纳指ETF汇添富",
-   "price": 2.334,
+   "price": 2.331,
    "iopv": 2.0102,
-   "premiumPct": 16.11,
-   "quoteTime": "20261231105821"
+   "premiumPct": 15.96,
+   "quoteTime": "20261231111230"
   },
   {
    "code": "513870",
    "index": "nasdaq",
    "name": "纳指ETF富国",
-   "price": 2.043,
+   "price": 2.042,
    "iopv": 1.7511,
-   "premiumPct": 16.67,
-   "quoteTime": "20261231105816"
+   "premiumPct": 16.61,
+   "quoteTime": "20261231111228"
   },
   {
    "code": "513390",
    "index": "nasdaq",
    "name": "纳指100ETF博时",
-   "price": 2.395,
+   "price": 2.391,
    "iopv": 2.0634,
-   "premiumPct": 16.07,
-   "quoteTime": "20261231105822"
+   "premiumPct": 15.88,
+   "quoteTime": "20261231111228"
   },
   {
    "code": "159632",
    "index": "nasdaq",
    "name": "纳斯达克ETF华安",
-   "price": 2.418,
+   "price": 2.416,
    "iopv": 2.0902,
-   "premiumPct": 15.68,
-   "quoteTime": "20261231105821"
+   "premiumPct": 15.59,
+   "quoteTime": "20261231111230"
   },
   {
    "code": "513500",
    "index": "sp500",
    "name": "标普500ETF博时",
-   "price": 2.553,
+   "price": 2.551,
    "iopv": 2.3228,
-   "premiumPct": 9.91,
-   "quoteTime": "20261231105820"
+   "premiumPct": 9.82,
+   "quoteTime": "20261231111229"
   },
   {
    "code": "159612",
    "index": "sp500",
    "name": "标普500ETF国泰",
-   "price": 1.992,
+   "price": 1.99,
    "iopv": 1.8222,
-   "premiumPct": 9.32,
-   "quoteTime": "20261231105821"
+   "premiumPct": 9.21,
+   "quoteTime": "20261231111230"
   },
   {
    "code": "513650",
@@ -1087,16 +1087,16 @@
    "price": 1.898,
    "iopv": 1.7704,
    "premiumPct": 7.21,
-   "quoteTime": "20261231105822"
+   "quoteTime": "20261231111228"
   },
   {
    "code": "159655",
    "index": "sp500",
    "name": "标普500ETF华夏",
-   "price": 1.926,
+   "price": 1.927,
    "iopv": 1.7797,
-   "premiumPct": 8.22,
-   "quoteTime": "20261231105821"
+   "premiumPct": 8.28,
+   "quoteTime": "20261231111230"
   }
  ],
  "directLimits": [
@@ -1142,9 +1142,9 @@
   },
   {
    "code": "021000",
-   "directLimit": 200,
+   "directLimit": 40,
    "agencyLimitAtVerify": null,
-   "announcementDate": "2026-07-20",
+   "announcementDate": "2026-12-30",
    "announcementUrl": "http://notice.10jqka.com.cn/api/pdf/aa26f0b2a01187ee.pdf",
    "verifiedAt": "2026-12-23",
    "note": "I类直销专属份额，代销不可售；仅南方基金APP/官网",
